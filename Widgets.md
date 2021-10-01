@@ -80,7 +80,7 @@ echo (string) new SomeWidget([
 ```
 
 Also you can use wpf_widget() function to call widget.
-```
+```php
 echo wpf_widget('\app\widgets\SomeWidget', [
     'title'   => 'Some title',
     'content' => 'Some text'
