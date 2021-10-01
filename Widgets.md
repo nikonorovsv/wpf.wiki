@@ -78,3 +78,11 @@ echo (string) new SomeWidget([
     'content' => 'Some text'
 ]);
 ```
+
+Also you can use wpf_widget() function to call widget.
+```
+echo wpf_widget('\app\widgets\SomeWidget', [
+    'title'   => 'Some title',
+    'content' => 'Some text'
+]);
+```
